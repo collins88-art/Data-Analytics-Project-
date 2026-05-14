@@ -1,27 +1,27 @@
 customer_id,name,city
 1,Allison Hill,East Jill
 2,Stephanie Miller,Johnsonland
-3,Jonathan Johnson,
+3,Jonathan Johnson,Port Lindachester
 4,Connie Lawrence,Port Lindachester
-5,Christopher Bernard,
+5,Christopher Bernard,Port Lindachester
 6,Ryan Munoz,Lake Stephenville
 7,Jamie Arnold,Barbaraland
-8,Darren Roberts,
+8,Darren Roberts,Port Lindachester
 9,Jesse Flowers,West Michael
 10,Mia Sutton,New Cynthiaside
 11,Carla Gray,Lake Mark
-12,Amy Underwood,
+12,Amy Underwood,Jasonfort
 13,Tommy Walter,Jasonfort
 14,Thomas Ellis,Donaldside
 15,Nicole Patterson,Coxberg
 16,Ann Williams,East Courtneychester
-17,Janice Carlson,
+17,Janice Carlson,Jasonfort
 18,Alexandra Le,Kaylamouth
 19,Jeffrey Chavez,Teresaburgh
 20,Ashley Garrett,East Nathaniel
 21,Troy Nielsen,New Mariotown
 22,Jack Galloway,Johnbury
-23,Theresa Miller,
+23,Theresa Miller,Jasonfort
 24,Betty Alvarez,West Allison
 25,Tracey Hickman,Lake Larry
 26,Marie Kim DDS,East Jeffreymouth
@@ -29,13 +29,13 @@ customer_id,name,city
 28,Taylor Heath,New Johnfort
 29,Carlos Walls,Sanchezfort
 30,Cheryl Davis,Gomezchester
-31,Nicholas Nunez,
+31,Nicholas Nunez,Sanchezfort
 32,Ashley Lee,Taylorburgh
 33,David Leblanc,Mortonside
 34,Matthew Fernandez,North Sarabury
 35,John Lewis,Barreraburgh
 36,William Baker,Mitchellside
-37,Katelyn Lee,
+37,Katelyn Lee,Sanchezfort
 38,Nicole Brown,Shawhaven
 39,Tyler Miller,North Brooke
 40,Cynthia Wilson,New Brooke
@@ -69,7 +69,7 @@ customer_id,name,city
 68,Rebecca Jackson,West Zacharymouth
 69,Trevor Young,Jeffreyborough
 70,Angel Riggs,South Robertshire
-71,Michael Snyder,
+71,Michael Snyder,South Robertshire
 72,Paul Carrillo,Port Ronaldburgh
 73,Melissa Marshall,Port David
 74,John Schmidt,Stephaniemouth
@@ -77,11 +77,11 @@ customer_id,name,city
 76,Paul Larsen,Katiehaven
 77,Mr. Jeremiah Reeves,West Matthew
 78,Angela Hernandez,Bensonborough
-79,Jason Daniels,
+79,Jason Daniels,South Robertshire
 80,Randy Shah,Port Nicoleshire
 81,Aaron Bell,Castanedachester
 82,Morgan Marsh,South Jeffrey
-83,Allen Rogers,
+83,Allen Rogers,South Robertshire
 84,Veronica Ferguson,Vargastown
 85,Jeffrey Camacho,North Jorge
 86,Jesse Rogers,Ramirezchester
@@ -91,11 +91,11 @@ customer_id,name,city
 90,Pamela Jackson,Port Loriport
 91,Alexander Collins,Sandersborough
 92,Michael Burton,Lake Kendraville
-93,Kylie Williams,
+93,Kylie Williams,West Nicolebury
 94,Gloria Atkinson,Garciastad
 95,Sandra Zimmerman,Thompsonhaven
 96,Debra Morton,Marshallshire
 97,Samuel Rivas,West Nicolebury
-98,Laura Barnett,
+98,Laura Barnett,West Nicolebury
 99,Daniel Salinas,Joshuaview
 100,Kellie Lee,Lake Richard

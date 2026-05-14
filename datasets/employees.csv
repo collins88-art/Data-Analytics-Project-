@@ -1,12 +1,12 @@
 employee_id,name,department
 1,Kevin Wolf,Finance
-2,Veronica Wall,
+2,Veronica Wall,Finance
 3,Isaac Turner,Operations
 4,Beth Williams,Finance
 5,Edgar Raymond,Operations
 6,Nicole Garcia,IT
 7,Duane Mendoza,Operations
-8,Vincent King,
+8,Vincent King,Finance
 9,Ashley Jones,Sales
 10,Kenneth Parks Jr.,Operations
 11,Tiffany Miller,IT
@@ -14,7 +14,7 @@ employee_id,name,department
 13,Lisa Rowe,Sales
 14,Terry Evans,IT
 15,Jessica Carroll,Finance
-16,Tyler Garcia,
+16,Tyler Garcia,IT
 17,Lori Baker,Finance
 18,David Arnold,Sales
 19,Jason Norris,IT
@@ -24,7 +24,7 @@ employee_id,name,department
 23,Regina Gonzalez,Sales
 24,Danny Hernandez,IT
 25,Charles Brown,Operations
-26,Linda Holloway,
+26,Linda Holloway,HR
 27,Jessica Harrison,HR
 28,James Nelson,HR
 29,Jessica George,
