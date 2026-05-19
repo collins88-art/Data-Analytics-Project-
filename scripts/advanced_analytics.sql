@@ -2,11 +2,11 @@
 SELECT 
 DATENAME(MONTH,order_date) AS order_month,
 SUM(amount) AS total_amount,
-AVG(price) AS average_price,
+--AVG(price) AS average_price,
 COUNT(DISTINCT customer_id) as total_customers
 FROM orders_details
 GROUP BY DATENAME(MONTH,order_date)
-ORDER BY order_month 
+ORDER BY total_amount desc
 
 --Now let's perform some cumulative analysis to see whether
 --the business is growing or declining
@@ -41,7 +41,7 @@ FROM (
 )t
 --Let's now deep dive into comparing our months 
 --Analyze the monthly performance of products by comparing their sales to both the 
---average sales performance and the previous year's sales.
+--average sales performance and the previous month's sales.
 
 SELECT 
 order_month,
